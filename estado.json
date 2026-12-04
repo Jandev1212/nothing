@@ -1,6 +1,6 @@
 {
   "bitcoin": "queda",
-  "ethereum": "normal",
+  "ethereum": "queda",
   "litecoin": "queda",
-  "solana": "normal"
+  "solana": "queda"
 }
